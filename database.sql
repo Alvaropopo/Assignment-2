@@ -1,11 +1,9 @@
 -- Event Registration System
 -- MySQL 8.0
 
-CREATE DATABASE IF NOT EXISTS event_registration
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
 
-USE event_registration;
+
+
 
 DROP TABLE IF EXISTS registrations;
 DROP TABLE IF EXISTS events;
